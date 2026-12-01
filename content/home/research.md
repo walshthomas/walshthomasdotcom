@@ -109,7 +109,7 @@ weight = 35
   <li class="paper-card">
     <a href="https://www.sciencedirect.com/science/article/pii/S001429212600276X" target="_blank" rel="noopener" class="paper-title-link">Making the Cut: Close Elections and Local Welfare Policy</a>
     <div class="meta-line">With <a href="https://nikolajbroberg.org/" target="_blank" rel="noopener">Nikolaj Broberg</a> and <a href="https://sites.google.com/view/tuulitahtinen/home" target="_blank" rel="noopener">Tuuli Tähtinen</a></div>
-    <div class="meta-label"><strong><em>European Economic Review</em></strong>, forthcoming</div>
+    <div class="meta-label"><strong><em>European Economic Review</em></strong>, 2027 (accepted November 2026)</div>
     <div class="paper-badges">
       <a href="https://www.sciencedirect.com/science/article/pii/S001429212600276X" target="_blank" rel="noopener" class="paper-badge"><svg><use href="#ico-ext"/></svg>EER</a>
       <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4980012" target="_blank" rel="noopener" class="paper-badge"><svg><use href="#ico-ext"/></svg>SSRN Working Paper</a>
