@@ -112,7 +112,7 @@ weight = 35
     <div class="meta-label"><strong><em>European Economic Review</em></strong>, forthcoming</div>
     <div class="paper-badges">
       <a href="https://www.sciencedirect.com/science/article/pii/S001429212600276X" target="_blank" rel="noopener" class="paper-badge"><svg><use href="#ico-ext"/></svg>EER</a>
-      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4980012" target="_blank" rel="noopener" class="paper-badge"><svg><use href="#ico-ext"/></svg>SSRN</a>
+      <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4980012" target="_blank" rel="noopener" class="paper-badge"><svg><use href="#ico-ext"/></svg>SSRN Working Paper</a>
     </div>
   </li>
 
