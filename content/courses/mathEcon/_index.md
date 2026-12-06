@@ -33,6 +33,8 @@ Last updated: 21-10-26
 - [Solutions to PS2 -- derivatives, elasticities](/courses/mathecon/ps2.pdf)
 - [Solutions to PS3 -- Returns to scale, Costs, Supply](/courses/mathecon/ps3.pdf)
 - [Solutions to PS4 -- Derivative with multivariate functions, Isoquants, Minimum-Cost Prduction, Convexity](/courses/mathecon/ps4.pdf)
+- [Solutions to PS5 -- Constrained Optimisations](/courses/mathecon/ps5.pdf)
+- [Revision Sheet (all-in-one)](/courses/mathecon/revision.pdf)
 </div>
 
 
