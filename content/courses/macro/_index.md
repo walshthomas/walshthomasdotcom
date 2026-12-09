@@ -19,17 +19,23 @@ Last updated: [DATE]
 
 ---
 ### <i class="fas fa-file-pdf"></i> Slides
-- Lecture 0: Introductions
-- Lecture 1: National Accounts and Aggregates
-- Lecture 2: Consumption Function and the Multiplier Model
-- Lecture 3: The Labour Market and Unemployment
-- Lecture 4: The IS-LM Curves
-- Lecture 5: Short Run Aggregate Supply
-- Lecture 6: Inflation Expectations and the Philips Curve
-- Lecture 7: Monetary Policy and Inflation Targetting 
-- Lecture 8: The Open Economy: Imports and Exports
-
-
+- Lecture 01: Introduction and Schools of Thought
+- Lecture 02: Measuring Income and Well-Being
+- Lecture 03: The Cost of Living
+- Lecture 04: Production and Growth
+- Lecture 05: Unemployment
+- Lecture 06: Saving, Investment and the Financial System
+- Lecture 07: The Monetary System
+- Lecture 08: Money Growth and Inflation
+- Lecture 09: Business Cycles
+- Lecture 10: Keynesian Economics and the IS-LM Model
+- Lecture 11: Aggregate Demand and Aggregate Supply
+- Lecture 12: Monetary and Fiscal Policy
+- Lecture 13: The Phillips Curve
+- Lecture 14: Open-Economy Macroeconomics
+- Lecture 15: Common Currency Areas, Brexit and the Euro
+- Lecture 16: Revision
+- Lecture 17: Exam Information and Q&A
 
 <div class="content-grid">
 
