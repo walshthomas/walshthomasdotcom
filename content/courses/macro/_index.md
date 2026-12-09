@@ -1,6 +1,6 @@
-# <i class="fas fa-chart-line"></i> <i class="fas fa-globe"></i> Macroeconomics [ECON 1001]
+# <i class="fas fa-chart-line"></i> <i class="fas fa-globe"></i> Macroeconomics [ECON 1063]
 
-Course content for First Year Macroeconomics [ECON 1001], University of Nottingham, AY2026-27.
+Course content for First Year Macroeconomics [ECON 1063], University of Nottingham, AY2026-27.
 
 This is the course page for Introduction to Macroeconomics. We will visit national accounts, the multiplier model, Aggregate Demand and Supply, and the Open Economy.
 
