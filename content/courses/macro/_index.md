@@ -1,18 +1,19 @@
 # <i class="fas fa-chart-line"></i> <i class="fas fa-globe"></i> Macroeconomics [ECON 1063]
 
-Course content for First Year Macroeconomics [ECON 1063], University of Nottingham, AY2026-27.
-
-This is the course page for Introduction to Macroeconomics. We will visit national accounts, the multiplier model, Aggregate Demand and Supply, and the Open Economy.
+Welcome to the course content for Introduction to Macroeconomics [ECON 1063], University of Nottingham, 2027.
 
 <div style="color: #666; font-size: 0.9rem; margin-bottom: 1rem;">
-Last updated: [DATE]
+Last updated: December 2026
 </div>
+
+### <i class="fas fa-file-pdf"></i> Important Documents
+- [Course Summary (pdf)](/courses/macro/1063_course_summary.pdf)
 
 ### <i class="fas fa-clock"></i> Timetable
 - *[TBD]*
 
 ### <i class="fas fa-clock"></i> Office Hours
-- [Check availability and book a slot [link to Calendly]](https://calendly.com/thomas-walsh)
+- [Check availability and book a slot [link to MS Bookings]](https://calendly.com/thomas-walsh)
 
 ### <i class="fas fa-pen"></i> Past exam papers
 - *[TBD]*
@@ -43,6 +44,8 @@ Last updated: [DATE]
 <div class="content-block">
 
 ### <i class="fas fa-file"></i> Books and Papers
+- Mankiw and Taylor, Macroeconomics, 7E, Cengage.
+- Recent previous editions of the text will cover the same material with slightly different page numbers of unit ordering
 - [CORE Econ Macroeconomics](https://books.core-econ.org/the-economy/macroeconomics/0-3-contents.html)
 
 </div>
