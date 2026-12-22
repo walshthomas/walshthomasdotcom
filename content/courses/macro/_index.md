@@ -46,7 +46,7 @@ Last updated: December 2026
 ### <i class="fas fa-file"></i> Books and Papers
 - Mankiw and Taylor, Macroeconomics, 7E, Cengage.
 - Recent previous editions of the text will cover the same material with slightly different page numbers of unit ordering
-- [CORE Econ Macroeconomics](https://books.core-econ.org/the-economy/macroeconomics/0-3-contents.html)
+- [CORE Econ Macroeconomics (online free)](https://books.core-econ.org/the-economy/macroeconomics/0-3-contents.html)
 
 </div>
 
